@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Traductor de Voz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Traductor de Voz</h1>
+
+    <div class="lang-select">
+      <select id="sourceLang">
+        <option value="es-ES">Español</option>
+        <option value="en-US">Inglés</option>
+        <option value="pt-BR">Portugués</option>
+        <option value="fr-FR">Francés</option>
+        <option value="de-DE">Alemán</option>
+        <option value="it-IT">Italiano</option>
+        <option value="ru-RU">Ruso</option>
+        <option value="zh-CN">Chino Mandarín</option>
+        <option value="ja-JP">Japonés</option>
+        <option value="ar-SA">Árabe</option>
+        <option value="hi-IN">Hindi</option>
+        <option value="bn-IN">Bengalí</option>
+        <option value="ko-KR">Coreano</option>
+        <option value="vi-VN">Vietnamita</option>
+        <option value="tr-TR">Turco</option>
+      </select>
+
+      <span class="swap">↔</span>
+
+      <select id="targetLang">
+        <option value="es-ES">Español</option>
+        <option value="en-US" selected>Inglés</option>
+        <option value="pt-BR">Portugués</option>
+        <option value="fr-FR">Francés</option>
+        <option value="de-DE">Alemán</option>
+        <option value="it-IT">Italiano</option>
+        <option value="ru-RU">Ruso</option>
+        <option value="zh-CN">Chino Mandarín</option>
+        <option value="ja-JP">Japonés</option>
+        <option value="ar-SA">Árabe</option>
+        <option value="hi-IN">Hindi</option>
+        <option value="bn-IN">Bengalí</option>
+        <option value="ko-KR">Coreano</option>
+        <option value="vi-VN">Vietnamita</option>
+        <option value="tr-TR">Turco</option>
+      </select>
+    </div>
+
+    <button id="startBtn" class="mic-btn">🎤 Hablar</button>
+    <button id="stopBtn" class="mic-btn" disabled>🛑 Detener</button>
+
+    <div class="text-box">
+      <h3>Lo que dijiste: <button class="copy-btn" data-target="originalText" title="Copiar">📋</button></h3>
+      <p id="originalText">...</p>
+    </div>
+
+    <div class="text-box">
+      <h3>Traducción: <button class="copy-btn" data-target="translatedText" title="Copiar">📋</button></h3>
+      <p id="translatedText">...</p>
+    </div>
+
+    <button id="speakBtn" disabled>🔊 Leer traducción</button>
+    <button id="clearBtn" class="clear-btn">🧹 Limpiar</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
